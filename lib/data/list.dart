@@ -1,0 +1,87 @@
+import 'package:taskmanager3/model/task.dart';
+
+List<Task> DummyTask() {
+  return [
+    Task(
+      id: '1',
+      title: 'Order 122',
+      subtitle: 'Create UI ',
+      assignee: 'Alice',
+      startedDate: DateTime(2025, 8, 9, 9, 0),
+      dueDate: DateTime.now().subtract(const Duration(hours: 4)),
+      highPriority: true,
+      started: true,
+    ),
+    Task(
+      id: '2',
+      title: 'Order 133',
+      subtitle: 'Connect ',
+      assignee: 'Bob',
+      startedDate: DateTime(2025, 8, 11, 10, 0),
+      dueDate: DateTime(2025, 8, 12, 17, 0),
+    ),
+    Task(
+      id: '3',
+      title: 'Order 144',
+      subtitle: 'Move data',
+      assignee: 'Charlie',
+      startedDate: DateTime(2025, 8, 13, 11, 0),
+      highPriority: true,
+    ),
+    Task(
+      id: '4',
+      title: 'Order 155',
+      subtitle: 'Cover all',
+      assignee: 'Diana',
+      startedDate: DateTime(2025, 8, 14, 14, 0),
+      dueDate: DateTime(2025, 8, 15, 12, 0),
+    ),
+    Task(
+      id: '5',
+      title: 'Order 144',
+      subtitle: 'Test',
+      assignee: 'Eve',
+      startedDate: DateTime(2025, 8, 16, 15, 0),
+      started: true,
+    ),
+    Task(
+      id: '6',
+      title: 'Order 155',
+      subtitle: 'weekly',
+      assignee: 'Frank',
+      startedDate: DateTime(2025, 8, 17, 9, 0),
+      dueDate: DateTime.now().subtract(const Duration(hours: 10)),
+    ),
+    Task(
+      id: '7',
+      title: 'Order 199',
+      subtitle: 'Review ',
+      assignee: 'Grace',
+      startedDate: DateTime(2025, 8, 18, 10, 0),
+    ),
+    Task(
+      id: '8',
+      title: 'Order 300',
+      subtitle: 'Resolve',
+      assignee: 'Hank',
+      startedDate: DateTime(2025, 8, 19, 13, 0),
+      dueDate: DateTime(2025, 8, 19, 17, 0),
+      highPriority: true,
+    ),
+    Task(
+      id: '9',
+      title: 'Order 500',
+      subtitle: 'Reduce ',
+      assignee: 'Ivy',
+      startedDate: DateTime(2025, 8, 20, 9, 30),
+    ),
+    Task(
+      id: '10',
+      title: 'Order 1024',
+      subtitle: 'Check',
+      assignee: 'Jack',
+      startedDate: DateTime(2025, 8, 21, 10, 0),
+      started: true,
+    ),
+  ];
+}
